@@ -21,7 +21,7 @@ The implementation uses Spring Boot (Web + Spring Data MongoDB) and GridFS via S
 
 ## Requirements
 
-- Java 17+ (the project POM currently sets a modern Java source/target)
+- Java 25+ (the project POM sets Java 25 source/target)
 - Maven 3.6+
 - A running MongoDB instance (local or via Docker) for integration scenarios. Unit tests are mocked and do not require a running DB.
 
